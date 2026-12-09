@@ -1,6 +1,6 @@
 # Ocean Visual Encyclopedia
 
-> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 118 cards across 14 subsystems, ordered by a 7-stage build sequence.
+> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 122 cards across 14 subsystems, ordered by a 7-stage build sequence.
 
 ## Machine-readable data
 
@@ -24,7 +24,7 @@
 4. **Water dynamics** — Foam, ripples, wakes, splashes, bubbles. (28 cards)
 5. **Environment** — Sky, atmosphere, seafloor, marine vegetation and life. (28 cards)
 6. **Immersion** — Camera submersion, waterline, sound and weather. (8 cards)
-7. **Optimization** — GPU simulation, LOD, adaptive quality and mobile performance. (22 cards)
+7. **Optimization** — GPU simulation, LOD, adaptive quality and mobile performance. (26 cards)
 
 ## 1. Optical phenomena
 
@@ -178,6 +178,10 @@
 - **Single-pass shoreline & crest foam** (Optimization; build stage 07 Optimization): Folds foam into the main water fragment using depth delta and Jacobian instead of a separate pass.
 - **Single-channel R8 masks** (Optimization; build stage 07 Optimization): Packs scalar foam and caustic masks in 1-byte R8 textures instead of 4-byte RGBA8.
 - **Pre-integrated GGX DFG LUT** (Optimization; build stage 07 Optimization): Replaces live specular environment integration with one shared 2D lookup.
+- **Hex-tiling & stochastic blending** (Optimization; build stage 07 Optimization): Blends randomly offset and rotated wave samples per hexagonal cell to eliminate FFT grid tiling.
+- **Irrational-scale cascade mixing** (Optimization; build stage 07 Optimization): Mixes overlapping wave cascades at non-integer scale ratios and rotated angles so beat patterns never align.
+- **Domain-warped anti-tiling** (Optimization; build stage 07 Optimization): Offsets wave UVs with low-frequency world-space noise so repeating FFT grids disappear from top-down views.
+- **Macro FBM swell modulation** (Optimization; build stage 07 Optimization): Layers baked world-space FBM swell and wind-gust masks over tiled FFT to break kilometer-scale uniformity.
 
 ## 14. Audio & atmosphere
 

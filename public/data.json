@@ -2,7 +2,7 @@
   "title": "Ocean Visual Encyclopedia",
   "description": "Visual reference atlas of ocean phenomena, lighting, dynamics and rendering techniques for Three.js / WebGL, organized by subsystem and by suggested build order.",
   "counts": {
-    "cards": 118,
+    "cards": 122,
     "subsystems": 14,
     "buildStages": 7
   },
@@ -182,7 +182,11 @@
         "opaque-depth-prepass-early-z",
         "single-pass-shoreline-foam",
         "single-channel-r8-masks",
-        "preintegrated-ggx-dfg-lut"
+        "preintegrated-ggx-dfg-lut",
+        "hex-tiling-stochastic-blending",
+        "irrational-scale-cascade-mixing",
+        "domain-warped-anti-tiling",
+        "macro-fbm-swell-modulation"
       ]
     }
   ],
@@ -371,7 +375,7 @@
     {
       "number": 13,
       "name": "Technical rendering methods",
-      "cardCount": 29,
+      "cardCount": 33,
       "cards": [
         "vertex-displacement",
         "procedural-noise",
@@ -401,7 +405,11 @@
         "opaque-depth-prepass-early-z",
         "single-pass-shoreline-foam",
         "single-channel-r8-masks",
-        "preintegrated-ggx-dfg-lut"
+        "preintegrated-ggx-dfg-lut",
+        "hex-tiling-stochastic-blending",
+        "irrational-scale-cascade-mixing",
+        "domain-warped-anti-tiling",
+        "macro-fbm-swell-modulation"
       ],
       "url": "/?view=subsystems&subsystem=13"
     },
@@ -1676,6 +1684,50 @@
       "stage": 7,
       "stageName": "Optimization",
       "image": "/cards/preintegrated-ggx-dfg-lut.webp"
+    },
+    {
+      "id": "hex-tiling-stochastic-blending",
+      "title": "Hex-tiling & stochastic blending",
+      "definition": "Blends randomly offset and rotated wave samples per hexagonal cell to eliminate FFT grid tiling.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "stageName": "Optimization",
+      "image": "/cards/hex-tiling-stochastic-blending.webp"
+    },
+    {
+      "id": "irrational-scale-cascade-mixing",
+      "title": "Irrational-scale cascade mixing",
+      "definition": "Mixes overlapping wave cascades at non-integer scale ratios and rotated angles so beat patterns never align.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "stageName": "Optimization",
+      "image": "/cards/irrational-scale-cascade-mixing.webp"
+    },
+    {
+      "id": "domain-warped-anti-tiling",
+      "title": "Domain-warped anti-tiling",
+      "definition": "Offsets wave UVs with low-frequency world-space noise so repeating FFT grids disappear from top-down views.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "stageName": "Optimization",
+      "image": "/cards/domain-warped-anti-tiling.webp"
+    },
+    {
+      "id": "macro-fbm-swell-modulation",
+      "title": "Macro FBM swell modulation",
+      "definition": "Layers baked world-space FBM swell and wind-gust masks over tiled FFT to break kilometer-scale uniformity.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "stageName": "Optimization",
+      "image": "/cards/macro-fbm-swell-modulation.webp"
     },
     {
       "id": "wave-ambience",

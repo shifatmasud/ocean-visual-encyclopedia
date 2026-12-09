@@ -1298,6 +1298,50 @@
       "bytes": 19686
     },
     {
+      "id": "hex-tiling-stochastic-blending",
+      "title": "Hex-tiling & stochastic blending",
+      "definition": "Blends randomly offset and rotated wave samples per hexagonal cell to eliminate FFT grid tiling.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "source": "WebGL2 optimization · isometric diorama",
+      "bytes": 35760
+    },
+    {
+      "id": "irrational-scale-cascade-mixing",
+      "title": "Irrational-scale cascade mixing",
+      "definition": "Mixes overlapping wave cascades at non-integer scale ratios and rotated angles so beat patterns never align.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "source": "WebGL2 optimization · isometric diorama",
+      "bytes": 34012
+    },
+    {
+      "id": "domain-warped-anti-tiling",
+      "title": "Domain-warped anti-tiling",
+      "definition": "Offsets wave UVs with low-frequency world-space noise so repeating FFT grids disappear from top-down views.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "source": "WebGL2 optimization · isometric diorama",
+      "bytes": 31108
+    },
+    {
+      "id": "macro-fbm-swell-modulation",
+      "title": "Macro FBM swell modulation",
+      "definition": "Layers baked world-space FBM swell and wind-gust masks over tiled FFT to break kilometer-scale uniformity.",
+      "category": "Optimization",
+      "subsystem": 13,
+      "subsystemName": "Technical rendering methods",
+      "stage": 7,
+      "source": "WebGL2 optimization · isometric diorama",
+      "bytes": 32766
+    },
+    {
       "id": "wave-ambience",
       "title": "Wave ambience",
       "definition": "Continuous ocean soundscape.",
