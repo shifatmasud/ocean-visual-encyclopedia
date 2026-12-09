@@ -30,17 +30,29 @@ function readUrl(): { view: View; subsystem: Filter; stage: Filter; query: strin
 }
 
 export default function App() {
-  const initial = useMemo(readUrl, []);
-  const [view, setView] = useState<View>(initial.view);
-  const [subsystem, setSubsystem] = useState<Filter>(initial.subsystem);
-  const [stage, setStage] = useState<Filter>(initial.stage);
-  const [query, setQuery] = useState(initial.query);
+  // The page is pre-rendered with the default state, so the first client render must match it;
+  // the URL is applied right after hydration to keep deep links working without a mismatch.
+  const [ready, setReady] = useState(false);
+  const [view, setView] = useState<View>("subsystems");
+  const [subsystem, setSubsystem] = useState<Filter>("all");
+  const [stage, setStage] = useState<Filter>("all");
+  const [query, setQuery] = useState("");
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const searchRef = useRef<HTMLInputElement>(null);
   const pillsRef = useRef<HTMLElement>(null);
 
+  useEffect(() => {
+    const next = readUrl();
+    setView(next.view);
+    setSubsystem(next.subsystem);
+    setStage(next.stage);
+    setQuery(next.query);
+    setReady(true);
+  }, []);
+
   // keep the address bar in step with the visible state so any view can be deep-linked
   useEffect(() => {
+    if (!ready) return;
     const url = new URL(window.location.href);
     const set = (key: string, value: string | null) => {
       if (value === null) url.searchParams.delete(key);
@@ -51,7 +63,7 @@ export default function App() {
     set("stage", view === "build-order" && stage !== "all" ? String(stage) : null);
     set("q", query.trim() || null);
     window.history.replaceState(null, "", url);
-  }, [view, subsystem, stage, query]);
+  }, [ready, view, subsystem, stage, query]);
 
   useEffect(() => {
     const onPop = () => {

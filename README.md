@@ -9,6 +9,7 @@ Every card is a photograph, a title, a one-sentence definition and a quiet categ
 - `src/data/cards.json` — the source of truth: title, definition, category, subsystem, build stage, image id.
 - `images-b64/*.webp.b64` — the card photos (640×400 WebP) as base64 text, because binary uploads through the repository API corrupt binaries. `scripts/decode-images.mjs` decodes them into `public/cards/*.webp` before every dev server and build.
 - `scripts/generate-public-data.mjs` — regenerates `public/data.json` and `public/llms.txt` from the card data on every build.
+- `scripts/prerender.mjs` — renders the whole page to static HTML (`src/entry-server.tsx`) and injects it into `dist/index.html`, so a plain `curl` already returns the full `<main>` / `<section>` / `<article>` tree; the browser hydrates it.
 
 ## Machine-readable endpoints
 
@@ -35,5 +36,5 @@ Parameters combine, e.g. `/?view=build-order&stage=4&q=foam`.
 ```bash
 npm install
 npm run dev      # decodes images, serves on http://localhost:5173
-npm run build    # decodes images, regenerates public data, type-checks, builds to dist/
+npm run build    # decodes images, regenerates public data, type-checks, builds and pre-renders to dist/
 ```
