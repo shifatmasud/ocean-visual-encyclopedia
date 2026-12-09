@@ -1,6 +1,6 @@
 # Ocean Visual Encyclopedia
 
-> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 98 cards across 14 subsystems, ordered by a 7-stage build sequence.
+> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 118 cards across 14 subsystems, ordered by a 7-stage build sequence.
 
 ## Machine-readable data
 
@@ -24,7 +24,7 @@
 4. **Water dynamics** — Foam, ripples, wakes, splashes, bubbles. (28 cards)
 5. **Environment** — Sky, atmosphere, seafloor, marine vegetation and life. (28 cards)
 6. **Immersion** — Camera submersion, waterline, sound and weather. (8 cards)
-7. **Optimization** — GPU simulation, LOD, adaptive quality and mobile performance. (2 cards)
+7. **Optimization** — GPU simulation, LOD, adaptive quality and mobile performance. (22 cards)
 
 ## 1. Optical phenomena
 
@@ -158,6 +158,26 @@
 - **Screen-space reflections** (Rendering; build stage 02 Optical realism): Approximating reflections using rendered screen information.
 - **Depth textures** (Rendering; build stage 02 Optical realism): Using scene depth to calculate water intersections and absorption.
 - **Procedural foam shader** (Rendering; build stage 04 Water dynamics): Generating foam from wave height, curvature and turbulence.
+- **Projected grid water mesh** (Optimization; build stage 07 Optimization): Uniform screen-space grid projected onto the ocean plane for constant pixel triangle density.
+- **CDLOD & quadtree morphing** (Optimization; build stage 07 Optimization): Continuous vertex morphing between concentric LOD rings to eliminate geometric popping.
+- **Tile frustum & horizon culling** (Optimization; build stage 07 Optimization): Skips off-screen and horizon-occluded ocean patches before vertex shading.
+- **Multi-band cascaded FFT** (Optimization; build stage 07 Optimization): Splits swell, mid-wave, and capillary spectra into separate tiled frequency cascades. WebGL2: run butterfly passes via ping-pong FBO fragment shaders.
+- **Temporal cascade amortization** (Optimization; build stage 07 Optimization): Updates slow or distant wave cascades every few frames to cut simulation cost.
+- **Packed RGBA16F displacement** (Optimization; build stage 07 Optimization): Packs wave height, choppiness, and Jacobian foam into half-float channels to halve bandwidth. WebGL2: requires EXT_color_buffer_half_float / float (or RGBA8 fallback).
+- **LEAN & Toksvig normal filtering** (Optimization; build stage 07 Optimization): Converts sub-pixel distant wave normal variance into roughness to prevent specular aliasing.
+- **Half-res volumetric & refraction** (Optimization; build stage 07 Optimization): Renders godrays, caustics, and underwater scattering at reduced resolution with bilateral upsampling.
+- **Planar-to-IBL reflection fallback** (Optimization; build stage 07 Optimization): Uses low-res planar reflections near the camera and pre-filtered env probes at distance.
+- **Baked scattering & Fresnel LUTs** (Optimization; build stage 07 Optimization): Replaces per-pixel Beer-Lambert and Fresnel math with fast 1D/2D lookup textures.
+- **Distance displacement fadeout** (Optimization; build stage 07 Optimization): Smoothly attenuates vertex displacement toward the horizon to eliminate sub-pixel shimmer.
+- **Zero-readback GPU instancing** (Optimization; build stage 07 Optimization): Culls and compacts spray, bubble, and kelp instances on the GPU without CPU stalls. WebGL2: use Transform Feedback or ping-pong FBO + drawElementsInstanced (collapse culled instances in vertex shader).
+- **Dynamic resolution scaling (DRS)** (Optimization; build stage 07 Optimization): Scales only the WebGL render target (0.7×–1.0×) on frame-time spikes while keeping UI crisp.
+- **Tiered octave & wave budget** (Optimization; build stage 07 Optimization): Drops Gerstner/FBM wave octaves (e.g. 8→3) on mobile or lower-tier GPUs.
+- **Altitude-gated refraction skip** (Optimization; build stage 07 Optimization): Skips underwater refraction and caustics passes once the camera rises high above the surface.
+- **Vertex-only distant normals** (Optimization; build stage 07 Optimization): Computes wave normals in the vertex shader beyond mid-range, cutting distant fragment fetches to zero.
+- **Opaque depth-prepass (early-Z)** (Optimization; build stage 07 Optimization): Renders terrain, rocks, and hulls first so hidden ocean pixels skip the water shader.
+- **Single-pass shoreline & crest foam** (Optimization; build stage 07 Optimization): Folds foam into the main water fragment using depth delta and Jacobian instead of a separate pass.
+- **Single-channel R8 masks** (Optimization; build stage 07 Optimization): Packs scalar foam and caustic masks in 1-byte R8 textures instead of 4-byte RGBA8.
+- **Pre-integrated GGX DFG LUT** (Optimization; build stage 07 Optimization): Replaces live specular environment integration with one shared 2D lookup.
 
 ## 14. Audio & atmosphere
 
