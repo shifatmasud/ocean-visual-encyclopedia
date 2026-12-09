@@ -2,12 +2,14 @@
 
 A minimal, visual-first reference atlas of ocean phenomena for Three.js / WebGL work: **101 cards** across **14 subsystems**, also ordered as a **7-stage build sequence**.
 
-Every card is a photograph, a title, a one-sentence definition and a quiet category label. Click a card for the large photo, the definition and its subsystem / build-stage context.
+Every card is an isometric 3D ocean diorama render, a title and a one-sentence definition. Click a card for the large image, the definition and its subsystem / build-stage context.
+
+UI controls use [Phosphor Icons](https://phosphoricons.com) (`@phosphor-icons/react`, `weight="regular"`, `size={18}`): magnifier and clear in the search field, grid and stack for the view toggle, arrows and close in the lightbox. Every icon button keeps an `aria-label`/`title` and `aria-pressed` so the controls stay legible to assistive tech and agents.
 
 ## Content model
 
 - `src/data/cards.json` — the source of truth: title, definition, category, subsystem, build stage, image id.
-- `images-b64/*.webp.b64` — the card photos (640×400 WebP) as base64 text, because binary uploads through the repository API corrupt binaries. `scripts/decode-images.mjs` decodes them into `public/cards/*.webp` before every dev server and build.
+- `images-b64/*.webp.b64` — the 101 card images (640×400 WebP isometric dioramas) as base64 text, because binary uploads through the repository API corrupt binaries. `scripts/decode-images.mjs` decodes them into `public/cards/*.webp` before every dev server and build.
 - `scripts/generate-public-data.mjs` — regenerates `public/data.json` and `public/llms.txt` from the card data on every build.
 - `scripts/prerender.mjs` — renders the whole page to static HTML (`src/entry-server.tsx`) and injects it into `dist/index.html`, so a plain `curl` already returns the full `<main>` / `<section>` / `<article>` tree; the browser hydrates it.
 
