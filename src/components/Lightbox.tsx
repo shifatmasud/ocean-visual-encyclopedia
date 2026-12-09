@@ -1,6 +1,8 @@
 import { useEffect, useRef } from "react";
 import { ArrowLeft, ArrowRight, X } from "@phosphor-icons/react";
 import { imageFor, type Card } from "../data";
+import { isSoundId } from "../audio";
+import { AudioButton } from "./AudioButton";
 
 type Props = {
   card: Card;
@@ -53,6 +55,7 @@ export function Lightbox({ card, onClose, onPrev, onNext }: Props) {
       <div className="lb-shell" data-card-id={card.id}>
         <div className="lb-bar">
           <div className="lb-actions">
+            {isSoundId(card.id) && <AudioButton id={card.id} title={card.title} />}
             <button type="button" className="icon-btn" onClick={onPrev} aria-label="Previous" title="Previous">
               <ArrowLeft size={18} weight="regular" aria-hidden="true" />
             </button>

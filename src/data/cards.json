@@ -733,28 +733,6 @@
    "bytes": 17480
   },
   {
-   "id": "whales",
-   "title": "Whales",
-   "definition": "Large marine mammals moving through open water.",
-   "category": "Life",
-   "subsystem": 9,
-   "subsystemName": "Marine life & bioluminescence",
-   "stage": 5,
-   "source": "Blue Whale wallpaper | 1920x1200 | #58090",
-   "bytes": 29046
-  },
-  {
-   "id": "sea-turtles",
-   "title": "Sea turtles",
-   "definition": "Marine reptiles swimming with flipper propulsion.",
-   "category": "Life",
-   "subsystem": 9,
-   "subsystemName": "Marine life & bioluminescence",
-   "stage": 5,
-   "source": "Top 4 Places to Swim and Dive with Turtles - Oceanic Worldwide",
-   "bytes": 63608
-  },
-  {
    "id": "bioluminescence",
    "title": "Bioluminescence",
    "definition": "Living organisms producing visible light.",
@@ -775,28 +753,6 @@
    "stage": 5,
    "source": "DinoPets | Dinoflagellates | Bioluminescent Plankton & Algae – Urbz®",
    "bytes": 86898
-  },
-  {
-   "id": "octopus",
-   "title": "Octopus",
-   "definition": "Flexible marine animal with flowing arm movement.",
-   "category": "Life",
-   "subsystem": 9,
-   "subsystemName": "Marine life & bioluminescence",
-   "stage": 5,
-   "source": "Sea Creatures: Underwater Photos by Gabriel Barathieu | Daily design inspiration for creatives | Inspiration Grid",
-   "bytes": 64492
-  },
-  {
-   "id": "stingrays",
-   "title": "Stingrays",
-   "definition": "Marine animals moving with undulating fins.",
-   "category": "Life",
-   "subsystem": 9,
-   "subsystemName": "Marine life & bioluminescence",
-   "stage": 5,
-   "source": "Beautiful shot of a stingray swimming blue water",
-   "bytes": 36310
   },
   {
    "id": "driftwood",

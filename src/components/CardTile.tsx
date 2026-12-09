@@ -1,5 +1,7 @@
 import { memo } from "react";
 import { imageFor, type Card } from "../data";
+import { isSoundId } from "../audio";
+import { AudioButton } from "./AudioButton";
 
 type Props = {
   card: Card;
@@ -37,7 +39,10 @@ export const CardTile = memo(function CardTile({ card, onOpen }: Props) {
         />
       </div>
       <div className="card-body">
-        <h3>{card.title}</h3>
+        <div className="card-head">
+          <h3>{card.title}</h3>
+          {isSoundId(card.id) && <AudioButton id={card.id} title={card.title} />}
+        </div>
         <p>{card.definition}</p>
       </div>
     </article>

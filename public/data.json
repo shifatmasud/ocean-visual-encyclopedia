@@ -2,7 +2,7 @@
   "title": "Ocean Visual Encyclopedia",
   "description": "Visual reference atlas of ocean phenomena, lighting, dynamics and rendering techniques for Three.js / WebGL, organized by subsystem and by suggested build order.",
   "counts": {
-    "cards": 101,
+    "cards": 97,
     "subsystems": 14,
     "buildStages": 7
   },
@@ -130,12 +130,8 @@
         "moonlight-path",
         "fish-schools",
         "jellyfish",
-        "whales",
-        "sea-turtles",
         "bioluminescence",
         "plankton",
-        "octopus",
-        "stingrays",
         "driftwood",
         "floating-seaweed",
         "buoyancy",
@@ -298,16 +294,12 @@
     {
       "number": 9,
       "name": "Marine life & bioluminescence",
-      "cardCount": 8,
+      "cardCount": 4,
       "cards": [
         "fish-schools",
         "jellyfish",
-        "whales",
-        "sea-turtles",
         "bioluminescence",
-        "plankton",
-        "octopus",
-        "stingrays"
+        "plankton"
       ],
       "url": "/?view=subsystems&subsystem=9"
     },
@@ -1079,28 +1071,6 @@
       "image": "/cards/jellyfish.webp"
     },
     {
-      "id": "whales",
-      "title": "Whales",
-      "definition": "Large marine mammals moving through open water.",
-      "category": "Life",
-      "subsystem": 9,
-      "subsystemName": "Marine life & bioluminescence",
-      "stage": 5,
-      "stageName": "Environment",
-      "image": "/cards/whales.webp"
-    },
-    {
-      "id": "sea-turtles",
-      "title": "Sea turtles",
-      "definition": "Marine reptiles swimming with flipper propulsion.",
-      "category": "Life",
-      "subsystem": 9,
-      "subsystemName": "Marine life & bioluminescence",
-      "stage": 5,
-      "stageName": "Environment",
-      "image": "/cards/sea-turtles.webp"
-    },
-    {
       "id": "bioluminescence",
       "title": "Bioluminescence",
       "definition": "Living organisms producing visible light.",
@@ -1121,28 +1091,6 @@
       "stage": 5,
       "stageName": "Environment",
       "image": "/cards/plankton.webp"
-    },
-    {
-      "id": "octopus",
-      "title": "Octopus",
-      "definition": "Flexible marine animal with flowing arm movement.",
-      "category": "Life",
-      "subsystem": 9,
-      "subsystemName": "Marine life & bioluminescence",
-      "stage": 5,
-      "stageName": "Environment",
-      "image": "/cards/octopus.webp"
-    },
-    {
-      "id": "stingrays",
-      "title": "Stingrays",
-      "definition": "Marine animals moving with undulating fins.",
-      "category": "Life",
-      "subsystem": 9,
-      "subsystemName": "Marine life & bioluminescence",
-      "stage": 5,
-      "stageName": "Environment",
-      "image": "/cards/stingrays.webp"
     },
     {
       "id": "driftwood",

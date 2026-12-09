@@ -1,6 +1,6 @@
 # Ocean Visual Encyclopedia
 
-> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 101 cards across 14 subsystems, ordered by a 7-stage build sequence.
+> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 97 cards across 14 subsystems, ordered by a 7-stage build sequence.
 
 ## Machine-readable data
 
@@ -22,7 +22,7 @@
 2. **Optical realism** — Fresnel, reflection, refraction, Beer–Lambert absorption. (11 cards)
 3. **Light transport** — Caustics, volumetric scattering, underwater rays. (8 cards)
 4. **Water dynamics** — Foam, ripples, wakes, splashes, bubbles. (28 cards)
-5. **Environment** — Sky, atmosphere, seafloor, marine vegetation and life. (32 cards)
+5. **Environment** — Sky, atmosphere, seafloor, marine vegetation and life. (28 cards)
 6. **Immersion** — Camera submersion, waterline, sound and weather. (8 cards)
 7. **Optimization** — GPU simulation, LOD, adaptive quality and mobile performance. (2 cards)
 
@@ -115,12 +115,8 @@
 
 - **Fish schools** (Life; build stage 05 Environment): Groups of fish swimming in coordinated patterns.
 - **Jellyfish** (Life; build stage 05 Environment): Translucent marine organisms with flowing tentacles.
-- **Whales** (Life; build stage 05 Environment): Large marine mammals moving through open water.
-- **Sea turtles** (Life; build stage 05 Environment): Marine reptiles swimming with flipper propulsion.
 - **Bioluminescence** (Life; build stage 05 Environment): Living organisms producing visible light.
 - **Plankton** (Life; build stage 05 Environment): Drifting organisms suspended in ocean water.
-- **Octopus** (Life; build stage 05 Environment): Flexible marine animal with flowing arm movement.
-- **Stingrays** (Life; build stage 05 Environment): Marine animals moving with undulating fins.
 
 ## 10. Floating objects & buoyancy
 
