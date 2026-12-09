@@ -2,7 +2,7 @@
   "title": "Ocean Visual Encyclopedia",
   "description": "Visual reference atlas of ocean phenomena, lighting, dynamics and rendering techniques for Three.js / WebGL, organized by subsystem and by suggested build order.",
   "counts": {
-    "cards": 97,
+    "cards": 98,
     "subsystems": 14,
     "buildStages": 7
   },
@@ -48,6 +48,7 @@
         "snells-window",
         "beer-lambert-absorption",
         "subsurface-scattering",
+        "caribbean-turquoise-sss",
         "total-internal-reflection",
         "specular-highlights",
         "waterline-distortion",
@@ -169,7 +170,7 @@
     {
       "number": 1,
       "name": "Optical phenomena",
-      "cardCount": 8,
+      "cardCount": 9,
       "cards": [
         "reflection",
         "refraction",
@@ -177,6 +178,7 @@
         "snells-window",
         "beer-lambert-absorption",
         "subsurface-scattering",
+        "caribbean-turquoise-sss",
         "total-internal-reflection",
         "specular-highlights"
       ],
@@ -442,6 +444,17 @@
       "stage": 2,
       "stageName": "Optical realism",
       "image": "/cards/subsurface-scattering.webp"
+    },
+    {
+      "id": "caribbean-turquoise-sss",
+      "title": "Caribbean turquoise & backlit SSS",
+      "definition": "Turquoise-aqua shallow reef water that glows where sunlight scatters through a backlit wave face.",
+      "category": "Optics",
+      "subsystem": 1,
+      "subsystemName": "Optical phenomena",
+      "stage": 2,
+      "stageName": "Optical realism",
+      "image": "/cards/caribbean-turquoise-sss.webp"
     },
     {
       "id": "total-internal-reflection",

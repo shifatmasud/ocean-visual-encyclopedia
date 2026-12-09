@@ -106,6 +106,17 @@
    "bytes": 42948
   },
   {
+   "id": "caribbean-turquoise-sss",
+   "title": "Caribbean turquoise & backlit SSS",
+   "definition": "Turquoise-aqua shallow reef water that glows where sunlight scatters through a backlit wave face.",
+   "category": "Optics",
+   "subsystem": 1,
+   "subsystemName": "Optical phenomena",
+   "stage": 2,
+   "source": "Generated reference · Caribbean reef lagoon",
+   "bytes": 21850
+  },
+  {
    "id": "total-internal-reflection",
    "title": "Total internal reflection",
    "definition": "Light reflects internally when it reaches an interface beyond the critical angle.",

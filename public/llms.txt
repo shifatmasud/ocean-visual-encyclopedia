@@ -1,6 +1,6 @@
 # Ocean Visual Encyclopedia
 
-> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 97 cards across 14 subsystems, ordered by a 7-stage build sequence.
+> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 98 cards across 14 subsystems, ordered by a 7-stage build sequence.
 
 ## Machine-readable data
 
@@ -19,7 +19,7 @@
 ## Build order
 
 1. **Surface foundation** — Gerstner / FFT waves, displacement, normals, swells. (12 cards)
-2. **Optical realism** — Fresnel, reflection, refraction, Beer–Lambert absorption. (11 cards)
+2. **Optical realism** — Fresnel, reflection, refraction, Beer–Lambert absorption. (12 cards)
 3. **Light transport** — Caustics, volumetric scattering, underwater rays. (8 cards)
 4. **Water dynamics** — Foam, ripples, wakes, splashes, bubbles. (28 cards)
 5. **Environment** — Sky, atmosphere, seafloor, marine vegetation and life. (28 cards)
@@ -34,6 +34,7 @@
 - **Snell's window** (Optics; build stage 02 Optical realism): Circular view of the sky seen underwater.
 - **Beer–Lambert absorption** (Optics; build stage 02 Optical realism): Light intensity decreases as it travels through water.
 - **Subsurface scattering** (Optics; build stage 02 Optical realism): Light enters and scatters within a translucent material.
+- **Caribbean turquoise & backlit SSS** (Optics; build stage 02 Optical realism): Turquoise-aqua shallow reef water that glows where sunlight scatters through a backlit wave face.
 - **Total internal reflection** (Optics; build stage 02 Optical realism): Light reflects internally when it reaches an interface beyond the critical angle.
 - **Specular highlights** (Optics; build stage 02 Optical realism): Bright directional reflections from the water surface.
 
