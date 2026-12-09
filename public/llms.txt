@@ -1,0 +1,170 @@
+# Ocean Visual Encyclopedia
+
+> Visual reference atlas of real-world ocean phenomena for Three.js / WebGL work: 101 cards across 14 subsystems, ordered by a 7-stage build sequence.
+
+## Machine-readable data
+
+- /data.json — every card (id, title, definition, category, subsystem, build stage, image URL) plus both groupings.
+- /cards/<id>.webp — card photograph, 640×400, one per card id.
+- The HTML page carries the same structure: <main>, one <section> per subsystem (`data-subsystem`) or build stage (`data-stage`), and one <article> per card (`data-card-id`, `data-subsystem`, `data-category`, `data-stage`).
+
+## URL parameters
+
+- `?view=subsystems` (default) — grouped by the 14 subsystems.
+- `?view=build-order` — grouped by the 7-step build sequence.
+- `?subsystem=1..14` — filter the subsystems view to one subsystem.
+- `?stage=1..7` — filter the build-order view to one stage.
+- `?q=<text>` — search titles, definitions, categories and subsystem names.
+
+## Build order
+
+1. **Surface foundation** — Gerstner / FFT waves, displacement, normals, swells. (12 cards)
+2. **Optical realism** — Fresnel, reflection, refraction, Beer–Lambert absorption. (11 cards)
+3. **Light transport** — Caustics, volumetric scattering, underwater rays. (8 cards)
+4. **Water dynamics** — Foam, ripples, wakes, splashes, bubbles. (28 cards)
+5. **Environment** — Sky, atmosphere, seafloor, marine vegetation and life. (32 cards)
+6. **Immersion** — Camera submersion, waterline, sound and weather. (8 cards)
+7. **Optimization** — GPU simulation, LOD, adaptive quality and mobile performance. (2 cards)
+
+## 1. Optical phenomena
+
+- **Reflection** (Optics; build stage 02 Optical realism): Light bouncing off the water surface.
+- **Refraction** (Optics; build stage 02 Optical realism): Light bending as it passes between air and water.
+- **Fresnel effect** (Optics; build stage 02 Optical realism): Reflectivity increases at grazing viewing angles.
+- **Snell's window** (Optics; build stage 02 Optical realism): Circular view of the sky seen underwater.
+- **Beer–Lambert absorption** (Optics; build stage 02 Optical realism): Light intensity decreases as it travels through water.
+- **Subsurface scattering** (Optics; build stage 02 Optical realism): Light enters and scatters within a translucent material.
+- **Total internal reflection** (Optics; build stage 02 Optical realism): Light reflects internally when it reaches an interface beyond the critical angle.
+- **Specular highlights** (Optics; build stage 02 Optical realism): Bright directional reflections from the water surface.
+
+## 2. Lighting phenomena
+
+- **Volumetric light rays** (Lighting; build stage 03 Light transport): Visible shafts of light traveling through water.
+- **Caustics** (Lighting; build stage 03 Light transport): Concentrated moving light patterns projected onto underwater surfaces.
+- **Global illumination** (Lighting; build stage 03 Light transport): Indirect light bouncing between surfaces and illuminating the environment.
+- **Volumetric scattering** (Lighting; build stage 03 Light transport): Light scattering through suspended material in water.
+- **Sun glitter** (Lighting; build stage 03 Light transport): Thousands of tiny sun reflections across wave facets.
+
+## 3. Surface waves & dynamics
+
+- **Ocean swells** (Dynamics; build stage 01 Surface foundation): Long-period waves traveling across the ocean.
+- **Capillary waves** (Dynamics; build stage 01 Surface foundation): Tiny surface waves governed primarily by surface tension.
+- **Gravity waves** (Dynamics; build stage 01 Surface foundation): Waves restored primarily by gravity.
+- **Gerstner waves** (Simulation; build stage 01 Surface foundation): Procedural trochoidal waves with realistic crest displacement.
+- **Wave breaking** (Dynamics; build stage 01 Surface foundation): Waves become unstable and collapse into turbulent water.
+- **Wave interference** (Dynamics; build stage 01 Surface foundation): Multiple waves combine and create complex surface patterns.
+- **Micro-ripples** (Dynamics; build stage 01 Surface foundation): Fine surface disturbances created by wind and fluid motion.
+- **Wave crest & trough** (Dynamics; build stage 01 Surface foundation): The highest and lowest portions of a wave.
+
+## 4. Foam, bubbles & whitewater
+
+- **Wave-crest foam** (Foam; build stage 04 Water dynamics): White foam forming along steep wave crests.
+- **Whitewater** (Foam; build stage 04 Water dynamics): Turbulent aerated water created by breaking waves.
+- **Foam patches** (Foam; build stage 04 Water dynamics): Accumulated floating foam regions.
+- **Microbubbles** (Foam; build stage 04 Water dynamics): Tiny air bubbles suspended in water.
+- **Bubble trails** (Foam; build stage 04 Water dynamics): Streams of bubbles rising through water.
+- **Foam streaks** (Foam; build stage 04 Water dynamics): Elongated foam patterns transported by currents.
+- **Surface froth** (Foam; build stage 04 Water dynamics): Small bubbles and foam concentrated at the surface.
+- **Air entrainment** (Foam; build stage 04 Water dynamics): Air becoming trapped and mixed into water.
+
+## 5. Splashes & water interactions
+
+- **Crown splash** (Splash; build stage 04 Water dynamics): A crown-shaped water formation after impact.
+- **Water droplets** (Splash; build stage 04 Water dynamics): Individual liquid particles detached from water.
+- **Water jets** (Splash; build stage 04 Water dynamics): Narrow streams of water projected into the air.
+- **Impact crater** (Splash; build stage 04 Water dynamics): Temporary depression created by an object striking water.
+- **Radial ripples** (Splash; build stage 04 Water dynamics): Circular waves expanding outward from an impact.
+- **Ripple interference** (Splash; build stage 04 Water dynamics): Interacting wave rings creating complex patterns.
+- **Wake trails** (Splash; build stage 04 Water dynamics): Disturbed water left behind a moving object.
+- **Ship wake** (Splash; build stage 04 Water dynamics): V-shaped wave pattern generated by a moving vessel.
+- **Vortex** (Splash; build stage 04 Water dynamics): Rotating fluid motion around a central axis.
+- **Eddies** (Splash; build stage 04 Water dynamics): Localized circular water circulation.
+
+## 6. Underwater environment
+
+- **Marine snow** (Underwater; build stage 03 Light transport): Tiny organic particles drifting through the water.
+- **Sediment clouds** (Underwater; build stage 05 Environment): Suspended seabed material disturbed by motion.
+- **Seafloor sand ripples** (Underwater; build stage 05 Environment): Wave-shaped patterns formed in underwater sand.
+- **Kelp forests** (Underwater; build stage 05 Environment): Dense underwater seaweed environments.
+- **Seagrass meadows** (Underwater; build stage 05 Environment): Underwater flowering plants covering shallow seabeds.
+- **Coral reefs** (Underwater; build stage 05 Environment): Complex marine ecosystems built by coral organisms.
+- **Depth attenuation** (Underwater; build stage 03 Light transport): Visibility, contrast and color decrease with distance underwater.
+- **Underwater fog** (Underwater; build stage 03 Light transport): Distance-dependent loss of visibility in water.
+
+## 7. Currents & ocean movement
+
+- **Surface currents** (Currents; build stage 05 Environment): Horizontal movement of upper ocean water.
+- **Deep ocean currents** (Currents; build stage 05 Environment): Large-scale circulation beneath the surface.
+- **Tidal currents** (Currents; build stage 05 Environment): Water movement driven by changing tides.
+- **Rip currents** (Currents; build stage 05 Environment): Narrow, powerful flows moving away from shore.
+- **Longshore currents** (Currents; build stage 05 Environment): Water moving parallel to a shoreline.
+- **Turbulence** (Currents; build stage 04 Water dynamics): Irregular, chaotic fluid motion.
+- **Water circulation** (Currents; build stage 05 Environment): Large-scale movement and redistribution of ocean water.
+
+## 8. Atmosphere & weather
+
+- **Horizon haze** (Atmosphere; build stage 05 Environment): Atmospheric scattering softening distant ocean views.
+- **Sea spray** (Atmosphere; build stage 05 Environment): Tiny airborne water droplets produced by waves and wind.
+- **Rain impact** (Atmosphere; build stage 05 Environment): Thousands of small impacts disturbing the ocean surface.
+- **Storm waves** (Atmosphere; build stage 05 Environment): Large waves driven by intense winds.
+- **Cloud shadows** (Atmosphere; build stage 05 Environment): Moving shadows cast across the ocean by clouds.
+- **Sunset reflection** (Atmosphere; build stage 05 Environment): Warm sunlight reflected across changing wave facets.
+- **Moonlight path** (Atmosphere; build stage 05 Environment): Reflected moonlight stretching across ocean waves.
+
+## 9. Marine life & bioluminescence
+
+- **Fish schools** (Life; build stage 05 Environment): Groups of fish swimming in coordinated patterns.
+- **Jellyfish** (Life; build stage 05 Environment): Translucent marine organisms with flowing tentacles.
+- **Whales** (Life; build stage 05 Environment): Large marine mammals moving through open water.
+- **Sea turtles** (Life; build stage 05 Environment): Marine reptiles swimming with flipper propulsion.
+- **Bioluminescence** (Life; build stage 05 Environment): Living organisms producing visible light.
+- **Plankton** (Life; build stage 05 Environment): Drifting organisms suspended in ocean water.
+- **Octopus** (Life; build stage 05 Environment): Flexible marine animal with flowing arm movement.
+- **Stingrays** (Life; build stage 05 Environment): Marine animals moving with undulating fins.
+
+## 10. Floating objects & buoyancy
+
+- **Driftwood** (Buoyancy; build stage 05 Environment): Wood transported by ocean currents.
+- **Floating seaweed** (Buoyancy; build stage 05 Environment): Vegetation moving with surface currents.
+- **Buoyancy** (Buoyancy; build stage 05 Environment): Upward force exerted by water on immersed objects.
+- **Object bobbing** (Buoyancy; build stage 05 Environment): Vertical movement of floating objects following waves.
+- **Waterline interaction** (Buoyancy; build stage 05 Environment): Boundary where an object meets the water surface.
+- **Wet surface transition** (Buoyancy; build stage 05 Environment): Material appearance changing through water contact.
+
+## 11. Camera & waterline effects
+
+- **Waterline transition** (Camera; build stage 06 Immersion): Camera view transitioning between air and water.
+- **Waterline distortion** (Camera; build stage 02 Optical realism): Optical distortion around the air-water boundary.
+- **Lens droplets** (Camera; build stage 06 Immersion): Water droplets adhering to the camera lens.
+- **Underwater depth of field** (Camera; build stage 06 Immersion): Focus-dependent blur through an underwater camera.
+- **Chromatic aberration** (Camera; build stage 06 Immersion): Color-channel separation around image details.
+
+## 12. Advanced physical phenomena
+
+- **Surface tension** (Physics; build stage 04 Water dynamics): Cohesive forces resisting deformation at the water surface.
+- **Viscosity** (Physics; build stage 04 Water dynamics): Resistance of water to flowing deformation.
+- **Fluid displacement** (Physics; build stage 04 Water dynamics): Water moving aside when an object enters or moves through it.
+- **Wave shoaling** (Physics; build stage 04 Water dynamics): Waves grow steeper as they enter shallower water.
+- **Wave diffraction** (Physics; build stage 04 Water dynamics): Waves spreading around obstacles and through openings.
+- **Wave refraction** (Physics; build stage 04 Water dynamics): Wave direction changing due to varying water depth.
+- **Wave run-up & backwash** (Physics; build stage 04 Water dynamics): Water advancing up a beach and flowing back.
+- **Storm surge** (Physics; build stage 04 Water dynamics): Abnormal coastal water-level rise driven by storms.
+
+## 13. Technical rendering methods
+
+- **Vertex displacement** (Rendering; build stage 01 Surface foundation): Moving mesh vertices to generate water waves.
+- **Procedural noise** (Rendering; build stage 01 Surface foundation): Generating natural-looking water patterns mathematically.
+- **Normal mapping** (Rendering; build stage 01 Surface foundation): Simulating fine surface orientation without adding geometry.
+- **FFT ocean simulation** (Rendering; build stage 01 Surface foundation): Synthesizing realistic ocean waves using frequency-domain methods.
+- **Ocean clipmaps** (Rendering; build stage 07 Optimization): Multi-resolution geometry for large ocean surfaces.
+- **GPU particle simulation** (Rendering; build stage 07 Optimization): Simulating large particle populations on the GPU.
+- **Screen-space reflections** (Rendering; build stage 02 Optical realism): Approximating reflections using rendered screen information.
+- **Depth textures** (Rendering; build stage 02 Optical realism): Using scene depth to calculate water intersections and absorption.
+- **Procedural foam shader** (Rendering; build stage 04 Water dynamics): Generating foam from wave height, curvature and turbulence.
+
+## 14. Audio & atmosphere
+
+- **Wave ambience** (Audio; build stage 06 Immersion): Continuous ocean soundscape.
+- **Underwater bubbles audio** (Audio; build stage 06 Immersion): Muffled bubbling and air-release sounds.
+- **Breaking surf audio** (Audio; build stage 06 Immersion): Dynamic sound of waves crashing and dissipating.
+- **Storm ambience** (Audio; build stage 06 Immersion): Wind, rain, thunder and rough water.

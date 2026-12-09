@@ -1,0 +1,45 @@
+import { memo } from "react";
+import { imageFor, type Card } from "../data";
+
+type Props = {
+  card: Card;
+  onOpen: (card: Card) => void;
+};
+
+export const CardTile = memo(function CardTile({ card, onOpen }: Props) {
+  return (
+    <article
+      className="card"
+      role="button"
+      tabIndex={0}
+      data-card-id={card.id}
+      data-subsystem={card.subsystem}
+      data-category={card.category}
+      data-stage={card.stage}
+      aria-label={`${card.title}. ${card.definition}`}
+      onClick={() => onOpen(card)}
+      onKeyDown={(event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          onOpen(card);
+        }
+      }}
+    >
+      <div className="thumb">
+        <img
+          src={imageFor(card)}
+          alt={`${card.title} — ${card.definition}`}
+          width={640}
+          height={400}
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div className="card-body">
+        <h3>{card.title}</h3>
+        <p>{card.definition}</p>
+        <span className="card-tag">{card.category}</span>
+      </div>
+    </article>
+  );
+});
