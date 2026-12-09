@@ -39,7 +39,6 @@ export const CardTile = memo(function CardTile({ card, onOpen }: Props) {
       <div className="card-body">
         <h3>{card.title}</h3>
         <p>{card.definition}</p>
-        <span className="card-tag">{card.category}</span>
       </div>
     </article>
   );

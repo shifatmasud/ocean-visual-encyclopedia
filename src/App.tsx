@@ -1,14 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { CardTile } from "./components/CardTile";
 import { Lightbox } from "./components/Lightbox";
-import { cards, encyclopediaTitle, matchesQuery, pad2, stages, subsystems, type Card } from "./data";
+import { cards, encyclopediaTitle, matchesQuery, stages, subsystems, type Card } from "./data";
 
 type View = "subsystems" | "build-order";
 type Filter = number | "all";
 
 type Group = {
   key: string;
-  number: string;
   name: string;
   goal?: string;
   cards: Card[];
@@ -105,7 +104,6 @@ export default function App() {
       return subsystems
         .map((entry) => ({
           key: `s-${entry.number}`,
-          number: pad2(entry.number),
           name: entry.name,
           cards: visible.filter((card) => card.subsystem === entry.number),
           attrs: { id: `subsystem-${entry.number}`, "data-subsystem": String(entry.number), "data-subsystem-name": entry.name },
@@ -115,7 +113,6 @@ export default function App() {
     return stages
       .map((entry) => ({
         key: `b-${entry.number}`,
-        number: pad2(entry.number),
         name: entry.name,
         goal: entry.goal,
         cards: visible.filter((card) => card.stage === entry.number),
@@ -260,7 +257,6 @@ export default function App() {
         {groups.map((group) => (
           <section className="group" key={group.key} {...group.attrs}>
             <div className="group-head">
-              <span className="group-num">{group.number}</span>
               <h2>{group.name}</h2>
             </div>
             {group.goal && <p className="group-goal">{group.goal}</p>}

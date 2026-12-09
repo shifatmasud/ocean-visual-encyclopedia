@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import { imageFor, pad2, stageName, type Card } from "../data";
+import { imageFor, type Card } from "../data";
 
 type Props = {
   card: Card;
@@ -77,9 +77,6 @@ export function Lightbox({ card, onClose, onPrev, onNext }: Props) {
           <div className="lb-content">
             <h2>{card.title}</h2>
             <p>{card.definition}</p>
-            <p className="lb-label">
-              {card.subsystemName} · stage {pad2(card.stage)} {stageName(card.stage)}
-            </p>
           </div>
         </div>
       </div>
