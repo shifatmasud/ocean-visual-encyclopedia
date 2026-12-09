@@ -10,6 +10,7 @@ export const CardTile = memo(function CardTile({ card, onOpen }: Props) {
   return (
     <article
       className="card"
+      id={card.id}
       role="button"
       tabIndex={0}
       data-card-id={card.id}

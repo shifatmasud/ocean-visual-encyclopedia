@@ -96,7 +96,7 @@ export default function App() {
           number: pad2(entry.number),
           name: entry.name,
           cards: visible.filter((card) => card.subsystem === entry.number),
-          attrs: { "data-subsystem": String(entry.number), "data-subsystem-name": entry.name },
+          attrs: { id: `subsystem-${entry.number}`, "data-subsystem": String(entry.number), "data-subsystem-name": entry.name },
         }))
         .filter((group) => group.cards.length > 0);
     }
@@ -107,7 +107,7 @@ export default function App() {
         name: entry.name,
         goal: entry.goal,
         cards: visible.filter((card) => card.stage === entry.number),
-        attrs: { "data-stage": String(entry.number), "data-stage-name": entry.name },
+        attrs: { id: `stage-${entry.number}`, "data-stage": String(entry.number), "data-stage-name": entry.name },
       }))
       .filter((group) => group.cards.length > 0);
   }, [visible, view]);

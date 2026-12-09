@@ -33,7 +33,6 @@ const cardRecord = (card) => ({
   stage: card.stage,
   stageName: stageName(card.stage),
   image: `/cards/${card.id}.webp`,
-  detailUrl: `/?view=subsystems&subsystem=${card.subsystem}&q=${encodeURIComponent(card.title)}`,
 });
 
 const payload = {

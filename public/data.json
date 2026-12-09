@@ -394,8 +394,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/reflection.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Reflection"
+      "image": "/cards/reflection.webp"
     },
     {
       "id": "refraction",
@@ -406,8 +405,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/refraction.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Refraction"
+      "image": "/cards/refraction.webp"
     },
     {
       "id": "fresnel-effect",
@@ -418,8 +416,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/fresnel-effect.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Fresnel%20effect"
+      "image": "/cards/fresnel-effect.webp"
     },
     {
       "id": "snells-window",
@@ -430,8 +427,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/snells-window.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Snell's%20window"
+      "image": "/cards/snells-window.webp"
     },
     {
       "id": "beer-lambert-absorption",
@@ -442,8 +438,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/beer-lambert-absorption.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Beer%E2%80%93Lambert%20absorption"
+      "image": "/cards/beer-lambert-absorption.webp"
     },
     {
       "id": "subsurface-scattering",
@@ -454,8 +449,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/subsurface-scattering.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Subsurface%20scattering"
+      "image": "/cards/subsurface-scattering.webp"
     },
     {
       "id": "total-internal-reflection",
@@ -466,8 +460,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/total-internal-reflection.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Total%20internal%20reflection"
+      "image": "/cards/total-internal-reflection.webp"
     },
     {
       "id": "specular-highlights",
@@ -478,8 +471,7 @@
       "subsystemName": "Optical phenomena",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/specular-highlights.webp",
-      "detailUrl": "/?view=subsystems&subsystem=1&q=Specular%20highlights"
+      "image": "/cards/specular-highlights.webp"
     },
     {
       "id": "volumetric-light-rays",
@@ -490,8 +482,7 @@
       "subsystemName": "Lighting phenomena",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/volumetric-light-rays.webp",
-      "detailUrl": "/?view=subsystems&subsystem=2&q=Volumetric%20light%20rays"
+      "image": "/cards/volumetric-light-rays.webp"
     },
     {
       "id": "caustics",
@@ -502,8 +493,7 @@
       "subsystemName": "Lighting phenomena",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/caustics.webp",
-      "detailUrl": "/?view=subsystems&subsystem=2&q=Caustics"
+      "image": "/cards/caustics.webp"
     },
     {
       "id": "global-illumination",
@@ -514,8 +504,7 @@
       "subsystemName": "Lighting phenomena",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/global-illumination.webp",
-      "detailUrl": "/?view=subsystems&subsystem=2&q=Global%20illumination"
+      "image": "/cards/global-illumination.webp"
     },
     {
       "id": "volumetric-scattering",
@@ -526,8 +515,7 @@
       "subsystemName": "Lighting phenomena",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/volumetric-scattering.webp",
-      "detailUrl": "/?view=subsystems&subsystem=2&q=Volumetric%20scattering"
+      "image": "/cards/volumetric-scattering.webp"
     },
     {
       "id": "sun-glitter",
@@ -538,8 +526,7 @@
       "subsystemName": "Lighting phenomena",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/sun-glitter.webp",
-      "detailUrl": "/?view=subsystems&subsystem=2&q=Sun%20glitter"
+      "image": "/cards/sun-glitter.webp"
     },
     {
       "id": "ocean-swells",
@@ -550,8 +537,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/ocean-swells.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Ocean%20swells"
+      "image": "/cards/ocean-swells.webp"
     },
     {
       "id": "capillary-waves",
@@ -562,8 +548,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/capillary-waves.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Capillary%20waves"
+      "image": "/cards/capillary-waves.webp"
     },
     {
       "id": "gravity-waves",
@@ -574,8 +559,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/gravity-waves.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Gravity%20waves"
+      "image": "/cards/gravity-waves.webp"
     },
     {
       "id": "gerstner-waves",
@@ -586,8 +570,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/gerstner-waves.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Gerstner%20waves"
+      "image": "/cards/gerstner-waves.webp"
     },
     {
       "id": "wave-breaking",
@@ -598,8 +581,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/wave-breaking.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Wave%20breaking"
+      "image": "/cards/wave-breaking.webp"
     },
     {
       "id": "wave-interference",
@@ -610,8 +592,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/wave-interference.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Wave%20interference"
+      "image": "/cards/wave-interference.webp"
     },
     {
       "id": "micro-ripples",
@@ -622,8 +603,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/micro-ripples.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Micro-ripples"
+      "image": "/cards/micro-ripples.webp"
     },
     {
       "id": "wave-crest-and-trough",
@@ -634,8 +614,7 @@
       "subsystemName": "Surface waves & dynamics",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/wave-crest-and-trough.webp",
-      "detailUrl": "/?view=subsystems&subsystem=3&q=Wave%20crest%20%26%20trough"
+      "image": "/cards/wave-crest-and-trough.webp"
     },
     {
       "id": "wave-crest-foam",
@@ -646,8 +625,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/wave-crest-foam.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Wave-crest%20foam"
+      "image": "/cards/wave-crest-foam.webp"
     },
     {
       "id": "whitewater",
@@ -658,8 +636,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/whitewater.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Whitewater"
+      "image": "/cards/whitewater.webp"
     },
     {
       "id": "foam-patches",
@@ -670,8 +647,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/foam-patches.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Foam%20patches"
+      "image": "/cards/foam-patches.webp"
     },
     {
       "id": "microbubbles",
@@ -682,8 +658,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/microbubbles.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Microbubbles"
+      "image": "/cards/microbubbles.webp"
     },
     {
       "id": "bubble-trails",
@@ -694,8 +669,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/bubble-trails.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Bubble%20trails"
+      "image": "/cards/bubble-trails.webp"
     },
     {
       "id": "foam-streaks",
@@ -706,8 +680,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/foam-streaks.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Foam%20streaks"
+      "image": "/cards/foam-streaks.webp"
     },
     {
       "id": "surface-froth",
@@ -718,8 +691,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/surface-froth.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Surface%20froth"
+      "image": "/cards/surface-froth.webp"
     },
     {
       "id": "air-entrainment",
@@ -730,8 +702,7 @@
       "subsystemName": "Foam, bubbles & whitewater",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/air-entrainment.webp",
-      "detailUrl": "/?view=subsystems&subsystem=4&q=Air%20entrainment"
+      "image": "/cards/air-entrainment.webp"
     },
     {
       "id": "crown-splash",
@@ -742,8 +713,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/crown-splash.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Crown%20splash"
+      "image": "/cards/crown-splash.webp"
     },
     {
       "id": "water-droplets",
@@ -754,8 +724,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/water-droplets.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Water%20droplets"
+      "image": "/cards/water-droplets.webp"
     },
     {
       "id": "water-jets",
@@ -766,8 +735,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/water-jets.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Water%20jets"
+      "image": "/cards/water-jets.webp"
     },
     {
       "id": "impact-crater",
@@ -778,8 +746,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/impact-crater.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Impact%20crater"
+      "image": "/cards/impact-crater.webp"
     },
     {
       "id": "radial-ripples",
@@ -790,8 +757,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/radial-ripples.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Radial%20ripples"
+      "image": "/cards/radial-ripples.webp"
     },
     {
       "id": "ripple-interference",
@@ -802,8 +768,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/ripple-interference.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Ripple%20interference"
+      "image": "/cards/ripple-interference.webp"
     },
     {
       "id": "wake-trails",
@@ -814,8 +779,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/wake-trails.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Wake%20trails"
+      "image": "/cards/wake-trails.webp"
     },
     {
       "id": "ship-wake",
@@ -826,8 +790,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/ship-wake.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Ship%20wake"
+      "image": "/cards/ship-wake.webp"
     },
     {
       "id": "vortex",
@@ -838,8 +801,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/vortex.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Vortex"
+      "image": "/cards/vortex.webp"
     },
     {
       "id": "eddies",
@@ -850,8 +812,7 @@
       "subsystemName": "Splashes & water interactions",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/eddies.webp",
-      "detailUrl": "/?view=subsystems&subsystem=5&q=Eddies"
+      "image": "/cards/eddies.webp"
     },
     {
       "id": "marine-snow",
@@ -862,8 +823,7 @@
       "subsystemName": "Underwater environment",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/marine-snow.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Marine%20snow"
+      "image": "/cards/marine-snow.webp"
     },
     {
       "id": "sediment-clouds",
@@ -874,8 +834,7 @@
       "subsystemName": "Underwater environment",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/sediment-clouds.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Sediment%20clouds"
+      "image": "/cards/sediment-clouds.webp"
     },
     {
       "id": "seafloor-sand-ripples",
@@ -886,8 +845,7 @@
       "subsystemName": "Underwater environment",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/seafloor-sand-ripples.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Seafloor%20sand%20ripples"
+      "image": "/cards/seafloor-sand-ripples.webp"
     },
     {
       "id": "kelp-forests",
@@ -898,8 +856,7 @@
       "subsystemName": "Underwater environment",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/kelp-forests.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Kelp%20forests"
+      "image": "/cards/kelp-forests.webp"
     },
     {
       "id": "seagrass-meadows",
@@ -910,8 +867,7 @@
       "subsystemName": "Underwater environment",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/seagrass-meadows.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Seagrass%20meadows"
+      "image": "/cards/seagrass-meadows.webp"
     },
     {
       "id": "coral-reefs",
@@ -922,8 +878,7 @@
       "subsystemName": "Underwater environment",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/coral-reefs.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Coral%20reefs"
+      "image": "/cards/coral-reefs.webp"
     },
     {
       "id": "depth-attenuation",
@@ -934,8 +889,7 @@
       "subsystemName": "Underwater environment",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/depth-attenuation.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Depth%20attenuation"
+      "image": "/cards/depth-attenuation.webp"
     },
     {
       "id": "underwater-fog",
@@ -946,8 +900,7 @@
       "subsystemName": "Underwater environment",
       "stage": 3,
       "stageName": "Light transport",
-      "image": "/cards/underwater-fog.webp",
-      "detailUrl": "/?view=subsystems&subsystem=6&q=Underwater%20fog"
+      "image": "/cards/underwater-fog.webp"
     },
     {
       "id": "surface-currents",
@@ -958,8 +911,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/surface-currents.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Surface%20currents"
+      "image": "/cards/surface-currents.webp"
     },
     {
       "id": "deep-ocean-currents",
@@ -970,8 +922,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/deep-ocean-currents.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Deep%20ocean%20currents"
+      "image": "/cards/deep-ocean-currents.webp"
     },
     {
       "id": "tidal-currents",
@@ -982,8 +933,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/tidal-currents.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Tidal%20currents"
+      "image": "/cards/tidal-currents.webp"
     },
     {
       "id": "rip-currents",
@@ -994,8 +944,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/rip-currents.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Rip%20currents"
+      "image": "/cards/rip-currents.webp"
     },
     {
       "id": "longshore-currents",
@@ -1006,8 +955,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/longshore-currents.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Longshore%20currents"
+      "image": "/cards/longshore-currents.webp"
     },
     {
       "id": "turbulence",
@@ -1018,8 +966,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/turbulence.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Turbulence"
+      "image": "/cards/turbulence.webp"
     },
     {
       "id": "water-circulation",
@@ -1030,8 +977,7 @@
       "subsystemName": "Currents & ocean movement",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/water-circulation.webp",
-      "detailUrl": "/?view=subsystems&subsystem=7&q=Water%20circulation"
+      "image": "/cards/water-circulation.webp"
     },
     {
       "id": "horizon-haze",
@@ -1042,8 +988,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/horizon-haze.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Horizon%20haze"
+      "image": "/cards/horizon-haze.webp"
     },
     {
       "id": "sea-spray",
@@ -1054,8 +999,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/sea-spray.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Sea%20spray"
+      "image": "/cards/sea-spray.webp"
     },
     {
       "id": "rain-impact",
@@ -1066,8 +1010,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/rain-impact.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Rain%20impact"
+      "image": "/cards/rain-impact.webp"
     },
     {
       "id": "storm-waves",
@@ -1078,8 +1021,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/storm-waves.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Storm%20waves"
+      "image": "/cards/storm-waves.webp"
     },
     {
       "id": "cloud-shadows",
@@ -1090,8 +1032,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/cloud-shadows.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Cloud%20shadows"
+      "image": "/cards/cloud-shadows.webp"
     },
     {
       "id": "sunset-reflection",
@@ -1102,8 +1043,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/sunset-reflection.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Sunset%20reflection"
+      "image": "/cards/sunset-reflection.webp"
     },
     {
       "id": "moonlight-path",
@@ -1114,8 +1054,7 @@
       "subsystemName": "Atmosphere & weather",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/moonlight-path.webp",
-      "detailUrl": "/?view=subsystems&subsystem=8&q=Moonlight%20path"
+      "image": "/cards/moonlight-path.webp"
     },
     {
       "id": "fish-schools",
@@ -1126,8 +1065,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/fish-schools.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Fish%20schools"
+      "image": "/cards/fish-schools.webp"
     },
     {
       "id": "jellyfish",
@@ -1138,8 +1076,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/jellyfish.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Jellyfish"
+      "image": "/cards/jellyfish.webp"
     },
     {
       "id": "whales",
@@ -1150,8 +1087,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/whales.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Whales"
+      "image": "/cards/whales.webp"
     },
     {
       "id": "sea-turtles",
@@ -1162,8 +1098,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/sea-turtles.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Sea%20turtles"
+      "image": "/cards/sea-turtles.webp"
     },
     {
       "id": "bioluminescence",
@@ -1174,8 +1109,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/bioluminescence.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Bioluminescence"
+      "image": "/cards/bioluminescence.webp"
     },
     {
       "id": "plankton",
@@ -1186,8 +1120,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/plankton.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Plankton"
+      "image": "/cards/plankton.webp"
     },
     {
       "id": "octopus",
@@ -1198,8 +1131,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/octopus.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Octopus"
+      "image": "/cards/octopus.webp"
     },
     {
       "id": "stingrays",
@@ -1210,8 +1142,7 @@
       "subsystemName": "Marine life & bioluminescence",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/stingrays.webp",
-      "detailUrl": "/?view=subsystems&subsystem=9&q=Stingrays"
+      "image": "/cards/stingrays.webp"
     },
     {
       "id": "driftwood",
@@ -1222,8 +1153,7 @@
       "subsystemName": "Floating objects & buoyancy",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/driftwood.webp",
-      "detailUrl": "/?view=subsystems&subsystem=10&q=Driftwood"
+      "image": "/cards/driftwood.webp"
     },
     {
       "id": "floating-seaweed",
@@ -1234,8 +1164,7 @@
       "subsystemName": "Floating objects & buoyancy",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/floating-seaweed.webp",
-      "detailUrl": "/?view=subsystems&subsystem=10&q=Floating%20seaweed"
+      "image": "/cards/floating-seaweed.webp"
     },
     {
       "id": "buoyancy",
@@ -1246,8 +1175,7 @@
       "subsystemName": "Floating objects & buoyancy",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/buoyancy.webp",
-      "detailUrl": "/?view=subsystems&subsystem=10&q=Buoyancy"
+      "image": "/cards/buoyancy.webp"
     },
     {
       "id": "object-bobbing",
@@ -1258,8 +1186,7 @@
       "subsystemName": "Floating objects & buoyancy",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/object-bobbing.webp",
-      "detailUrl": "/?view=subsystems&subsystem=10&q=Object%20bobbing"
+      "image": "/cards/object-bobbing.webp"
     },
     {
       "id": "waterline-interaction",
@@ -1270,8 +1197,7 @@
       "subsystemName": "Floating objects & buoyancy",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/waterline-interaction.webp",
-      "detailUrl": "/?view=subsystems&subsystem=10&q=Waterline%20interaction"
+      "image": "/cards/waterline-interaction.webp"
     },
     {
       "id": "wet-surface-transition",
@@ -1282,8 +1208,7 @@
       "subsystemName": "Floating objects & buoyancy",
       "stage": 5,
       "stageName": "Environment",
-      "image": "/cards/wet-surface-transition.webp",
-      "detailUrl": "/?view=subsystems&subsystem=10&q=Wet%20surface%20transition"
+      "image": "/cards/wet-surface-transition.webp"
     },
     {
       "id": "waterline-transition",
@@ -1294,8 +1219,7 @@
       "subsystemName": "Camera & waterline effects",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/waterline-transition.webp",
-      "detailUrl": "/?view=subsystems&subsystem=11&q=Waterline%20transition"
+      "image": "/cards/waterline-transition.webp"
     },
     {
       "id": "waterline-distortion",
@@ -1306,8 +1230,7 @@
       "subsystemName": "Camera & waterline effects",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/waterline-distortion.webp",
-      "detailUrl": "/?view=subsystems&subsystem=11&q=Waterline%20distortion"
+      "image": "/cards/waterline-distortion.webp"
     },
     {
       "id": "lens-droplets",
@@ -1318,8 +1241,7 @@
       "subsystemName": "Camera & waterline effects",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/lens-droplets.webp",
-      "detailUrl": "/?view=subsystems&subsystem=11&q=Lens%20droplets"
+      "image": "/cards/lens-droplets.webp"
     },
     {
       "id": "underwater-depth-of-field",
@@ -1330,8 +1252,7 @@
       "subsystemName": "Camera & waterline effects",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/underwater-depth-of-field.webp",
-      "detailUrl": "/?view=subsystems&subsystem=11&q=Underwater%20depth%20of%20field"
+      "image": "/cards/underwater-depth-of-field.webp"
     },
     {
       "id": "chromatic-aberration",
@@ -1342,8 +1263,7 @@
       "subsystemName": "Camera & waterline effects",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/chromatic-aberration.webp",
-      "detailUrl": "/?view=subsystems&subsystem=11&q=Chromatic%20aberration"
+      "image": "/cards/chromatic-aberration.webp"
     },
     {
       "id": "surface-tension",
@@ -1354,8 +1274,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/surface-tension.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Surface%20tension"
+      "image": "/cards/surface-tension.webp"
     },
     {
       "id": "viscosity",
@@ -1366,8 +1285,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/viscosity.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Viscosity"
+      "image": "/cards/viscosity.webp"
     },
     {
       "id": "fluid-displacement",
@@ -1378,8 +1296,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/fluid-displacement.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Fluid%20displacement"
+      "image": "/cards/fluid-displacement.webp"
     },
     {
       "id": "wave-shoaling",
@@ -1390,8 +1307,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/wave-shoaling.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Wave%20shoaling"
+      "image": "/cards/wave-shoaling.webp"
     },
     {
       "id": "wave-diffraction",
@@ -1402,8 +1318,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/wave-diffraction.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Wave%20diffraction"
+      "image": "/cards/wave-diffraction.webp"
     },
     {
       "id": "wave-refraction",
@@ -1414,8 +1329,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/wave-refraction.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Wave%20refraction"
+      "image": "/cards/wave-refraction.webp"
     },
     {
       "id": "wave-run-up-and-backwash",
@@ -1426,8 +1340,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/wave-run-up-and-backwash.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Wave%20run-up%20%26%20backwash"
+      "image": "/cards/wave-run-up-and-backwash.webp"
     },
     {
       "id": "storm-surge",
@@ -1438,8 +1351,7 @@
       "subsystemName": "Advanced physical phenomena",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/storm-surge.webp",
-      "detailUrl": "/?view=subsystems&subsystem=12&q=Storm%20surge"
+      "image": "/cards/storm-surge.webp"
     },
     {
       "id": "vertex-displacement",
@@ -1450,8 +1362,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/vertex-displacement.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Vertex%20displacement"
+      "image": "/cards/vertex-displacement.webp"
     },
     {
       "id": "procedural-noise",
@@ -1462,8 +1373,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/procedural-noise.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Procedural%20noise"
+      "image": "/cards/procedural-noise.webp"
     },
     {
       "id": "normal-mapping",
@@ -1474,8 +1384,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/normal-mapping.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Normal%20mapping"
+      "image": "/cards/normal-mapping.webp"
     },
     {
       "id": "fft-ocean-simulation",
@@ -1486,8 +1395,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 1,
       "stageName": "Surface foundation",
-      "image": "/cards/fft-ocean-simulation.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=FFT%20ocean%20simulation"
+      "image": "/cards/fft-ocean-simulation.webp"
     },
     {
       "id": "ocean-clipmaps",
@@ -1498,8 +1406,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 7,
       "stageName": "Optimization",
-      "image": "/cards/ocean-clipmaps.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Ocean%20clipmaps"
+      "image": "/cards/ocean-clipmaps.webp"
     },
     {
       "id": "gpu-particle-simulation",
@@ -1510,8 +1417,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 7,
       "stageName": "Optimization",
-      "image": "/cards/gpu-particle-simulation.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=GPU%20particle%20simulation"
+      "image": "/cards/gpu-particle-simulation.webp"
     },
     {
       "id": "screen-space-reflections",
@@ -1522,8 +1428,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/screen-space-reflections.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Screen-space%20reflections"
+      "image": "/cards/screen-space-reflections.webp"
     },
     {
       "id": "depth-textures",
@@ -1534,8 +1439,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 2,
       "stageName": "Optical realism",
-      "image": "/cards/depth-textures.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Depth%20textures"
+      "image": "/cards/depth-textures.webp"
     },
     {
       "id": "procedural-foam-shader",
@@ -1546,8 +1450,7 @@
       "subsystemName": "Technical rendering methods",
       "stage": 4,
       "stageName": "Water dynamics",
-      "image": "/cards/procedural-foam-shader.webp",
-      "detailUrl": "/?view=subsystems&subsystem=13&q=Procedural%20foam%20shader"
+      "image": "/cards/procedural-foam-shader.webp"
     },
     {
       "id": "wave-ambience",
@@ -1558,8 +1461,7 @@
       "subsystemName": "Audio & atmosphere",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/wave-ambience.webp",
-      "detailUrl": "/?view=subsystems&subsystem=14&q=Wave%20ambience"
+      "image": "/cards/wave-ambience.webp"
     },
     {
       "id": "underwater-bubbles-audio",
@@ -1570,8 +1472,7 @@
       "subsystemName": "Audio & atmosphere",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/underwater-bubbles-audio.webp",
-      "detailUrl": "/?view=subsystems&subsystem=14&q=Underwater%20bubbles%20audio"
+      "image": "/cards/underwater-bubbles-audio.webp"
     },
     {
       "id": "breaking-surf-audio",
@@ -1582,8 +1483,7 @@
       "subsystemName": "Audio & atmosphere",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/breaking-surf-audio.webp",
-      "detailUrl": "/?view=subsystems&subsystem=14&q=Breaking%20surf%20audio"
+      "image": "/cards/breaking-surf-audio.webp"
     },
     {
       "id": "storm-ambience",
@@ -1594,8 +1494,7 @@
       "subsystemName": "Audio & atmosphere",
       "stage": 6,
       "stageName": "Immersion",
-      "image": "/cards/storm-ambience.webp",
-      "detailUrl": "/?view=subsystems&subsystem=14&q=Storm%20ambience"
+      "image": "/cards/storm-ambience.webp"
     }
   ]
 }
