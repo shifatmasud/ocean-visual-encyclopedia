@@ -101,13 +101,8 @@ button {
 }
 
 .search-icon {
-  width: 16px;
-  height: 16px;
   flex: none;
-  fill: none;
-  stroke: var(--tertiary);
-  stroke-width: 1.8;
-  stroke-linecap: round;
+  color: var(--tertiary);
 }
 
 .search input {
@@ -135,17 +130,9 @@ button {
   flex: none;
   display: grid;
   place-items: center;
-  width: 20px;
-  height: 20px;
-}
-
-.search-clear svg {
-  width: 12px;
-  height: 12px;
-  fill: none;
-  stroke: var(--tertiary);
-  stroke-width: 1.8;
-  stroke-linecap: round;
+  width: 24px;
+  height: 24px;
+  color: var(--tertiary);
 }
 
 .switch {
@@ -158,8 +145,11 @@ button {
 }
 
 .switch button {
+  display: grid;
+  place-items: center;
+  width: 44px;
   height: 38px;
-  padding: 0 16px;
+  padding: 0;
   border-radius: 999px;
   font-size: 16px;
   font-weight: 400;
@@ -333,20 +323,11 @@ button {
   height: 40px;
   border-radius: 999px;
   background: var(--surface);
+  color: var(--ink);
 }
 
 .icon-btn:hover {
   background: var(--surface-hover);
-}
-
-.icon-btn svg {
-  width: 16px;
-  height: 16px;
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 1.6;
-  stroke-linecap: round;
-  stroke-linejoin: round;
 }
 
 .lb-panel {

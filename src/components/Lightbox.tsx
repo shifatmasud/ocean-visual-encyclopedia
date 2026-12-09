@@ -1,4 +1,5 @@
 import { useEffect, useRef } from "react";
+import { ArrowLeft, ArrowRight, X } from "@phosphor-icons/react";
 import { imageFor, type Card } from "../data";
 
 type Props = {
@@ -52,20 +53,14 @@ export function Lightbox({ card, onClose, onPrev, onNext }: Props) {
       <div className="lb-shell" data-card-id={card.id}>
         <div className="lb-bar">
           <div className="lb-actions">
-            <button type="button" className="icon-btn" onClick={onPrev} aria-label="Previous card">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M14.5 5.5 8 12l6.5 6.5" />
-              </svg>
+            <button type="button" className="icon-btn" onClick={onPrev} aria-label="Previous" title="Previous">
+              <ArrowLeft size={18} weight="regular" aria-hidden="true" />
             </button>
-            <button type="button" className="icon-btn" onClick={onNext} aria-label="Next card">
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M9.5 5.5 16 12l-6.5 6.5" />
-              </svg>
+            <button type="button" className="icon-btn" onClick={onNext} aria-label="Next" title="Next">
+              <ArrowRight size={18} weight="regular" aria-hidden="true" />
             </button>
-            <button type="button" className="icon-btn" onClick={onClose} aria-label="Close" ref={closeRef}>
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M6 6l12 12M18 6L6 18" />
-              </svg>
+            <button type="button" className="icon-btn" onClick={onClose} aria-label="Close" title="Close" ref={closeRef}>
+              <X size={18} weight="regular" aria-hidden="true" />
             </button>
           </div>
         </div>

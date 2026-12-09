@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { MagnifyingGlass, SquaresFour, Stack, X } from "@phosphor-icons/react";
 import { CardTile } from "./components/CardTile";
 import { Lightbox } from "./components/Lightbox";
 import { cards, encyclopediaTitle, matchesQuery, stages, subsystems, type Card } from "./data";
@@ -162,10 +163,7 @@ export default function App() {
         <div className="container header-row">
           <h1 className="brand">{encyclopediaTitle}</h1>
           <div className="search">
-            <svg className="search-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="11" cy="11" r="6.4" />
-              <path d="M15.8 15.8 21 21" />
-            </svg>
+            <MagnifyingGlass className="search-icon" size={18} weight="regular" aria-hidden="true" />
             <input
               ref={searchRef}
               type="search"
@@ -177,30 +175,30 @@ export default function App() {
             />
             {query && (
               <button type="button" className="search-clear" onClick={() => setQuery("")} aria-label="Clear search">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M7 7l10 10M17 7 7 17" />
-                </svg>
+                <X size={18} weight="regular" aria-hidden="true" />
               </button>
             )}
           </div>
-          <div className="switch" role="tablist" aria-label="View">
+          <div className="switch" role="group" aria-label="View">
             <button
               type="button"
-              role="tab"
-              aria-selected={view === "subsystems"}
-              className={view === "subsystems" ? "is-active" : ""}
+              className={`switch-btn ${view === "subsystems" ? "is-active" : ""}`}
+              aria-label="Subsystems"
+              aria-pressed={view === "subsystems"}
+              title="Subsystems"
               onClick={() => switchView("subsystems")}
             >
-              Subsystems
+              <SquaresFour size={18} weight="regular" aria-hidden="true" />
             </button>
             <button
               type="button"
-              role="tab"
-              aria-selected={view === "build-order"}
-              className={view === "build-order" ? "is-active" : ""}
+              className={`switch-btn ${view === "build-order" ? "is-active" : ""}`}
+              aria-label="Build Order"
+              aria-pressed={view === "build-order"}
+              title="Build Order"
               onClick={() => switchView("build-order")}
             >
-              Build Order
+              <Stack size={18} weight="regular" aria-hidden="true" />
             </button>
           </div>
         </div>
