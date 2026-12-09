@@ -75,6 +75,7 @@ export function Lightbox({ card, onClose, onPrev, onNext }: Props) {
           <div className="lb-content">
             <h2>{card.title}</h2>
             <p>{card.definition}</p>
+            {card.note && <p className="card-note">{card.note}</p>}
           </div>
         </div>
       </div>

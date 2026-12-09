@@ -835,12 +835,13 @@
    "id": "waterline-transition",
    "title": "Waterline transition",
    "definition": "Camera view transitioning between air and water.",
+   "note": "Note: no camera-position-based effect trigger — all effects must live in world space.",
    "category": "Camera",
    "subsystem": 11,
    "subsystemName": "Camera & waterline effects",
    "stage": 6,
    "source": "Underwater Photo Tips: Split-Level Photos | Scuba Diving",
-   "bytes": 58792
+   "bytes": 18010
   },
   {
    "id": "waterline-distortion",

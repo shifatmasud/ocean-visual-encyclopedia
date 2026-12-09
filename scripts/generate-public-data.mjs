@@ -27,6 +27,7 @@ const cardRecord = (card) => ({
   id: card.id,
   title: card.title,
   definition: card.definition,
+  ...(card.note ? { note: card.note } : {}),
   category: card.category,
   subsystem: card.subsystem,
   subsystemName: card.subsystemName,
@@ -98,7 +99,7 @@ for (const subsystem of payload.subsystems.slice().sort((a, b) => a.number - b.n
   lines.push(`## ${subsystem.number}. ${subsystem.name}`, "");
   for (const card of entry) {
     lines.push(
-      `- **${card.title}** (${card.category}; build stage ${pad2(card.stage)} ${stageName(card.stage)}): ${card.definition}`,
+      `- **${card.title}** (${card.category}; build stage ${pad2(card.stage)} ${stageName(card.stage)}): ${card.definition}${card.note ? ` ${card.note}` : ""}`,
     );
   }
   lines.push("");

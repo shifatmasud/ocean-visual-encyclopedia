@@ -4,6 +4,7 @@ export type Card = {
   id: string;
   title: string;
   definition: string;
+  note?: string;
   category: string;
   subsystem: number;
   subsystemName: string;

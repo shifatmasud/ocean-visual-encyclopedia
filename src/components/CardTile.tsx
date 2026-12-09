@@ -44,6 +44,7 @@ export const CardTile = memo(function CardTile({ card, onOpen }: Props) {
           {isSoundId(card.id) && <AudioButton id={card.id} title={card.title} />}
         </div>
         <p>{card.definition}</p>
+        {card.note && <p className="card-note">{card.note}</p>}
       </div>
     </article>
   );

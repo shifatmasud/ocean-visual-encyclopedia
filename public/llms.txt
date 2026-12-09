@@ -130,7 +130,7 @@
 
 ## 11. Camera & waterline effects
 
-- **Waterline transition** (Camera; build stage 06 Immersion): Camera view transitioning between air and water.
+- **Waterline transition** (Camera; build stage 06 Immersion): Camera view transitioning between air and water. Note: no camera-position-based effect trigger — all effects must live in world space.
 - **Waterline distortion** (Camera; build stage 02 Optical realism): Optical distortion around the air-water boundary.
 - **Lens droplets** (Camera; build stage 06 Immersion): Water droplets adhering to the camera lens.
 - **Underwater depth of field** (Camera; build stage 06 Immersion): Focus-dependent blur through an underwater camera.

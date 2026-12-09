@@ -295,6 +295,13 @@ button {
   color: var(--secondary);
 }
 
+/* an extra build note sits quietly under the definition, same 16px/400 hierarchy */
+.card-body p.card-note,
+.lb-content p.card-note {
+  margin-top: 4px;
+  color: var(--tertiary);
+}
+
 .empty {
   margin: 0;
   padding: 40px 0;
